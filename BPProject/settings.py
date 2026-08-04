@@ -171,5 +171,5 @@ ADMIN_EMAIL = os.environ.get('ADMIN_EMAIL', 'abhishekbachan911@gmail.com')
 # Redirect unauthenticated users to this URL
 LOGIN_URL = 'login'
 
-CSRF_TRUSTED_ORIGINS = [ "https://bloodbankmanagement-x9af.onrender.com", ]
+CSRF_TRUSTED_ORIGINS = [ "https://*.onrender.com", ]
 
